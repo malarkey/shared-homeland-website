@@ -667,30 +667,12 @@ layout: layouts/term.html
 
 <!--StartFragment-->
 
-**Hagar Kotef**
-
-“Home” is a territorial unit, a function organizing an array of things (kinship, property, natality and mortality), a key node in the frame of private property (and as such a site of exclusion), and a site of attachment, intimacy, belonging, and subject formation[<!--\[if !supportFootnotes]-->\[1]<!--\[endif]-->](#_ftn1).  It is “a space of belonging and alienation, intimacy and violence, desire and fear,” as Alison Blunt and Ann Varley put it (Blunt and Varley, 2004, p. 3), which is “fundamental to being.”[<!--\[if !supportFootnotes]-->\[2]<!--\[endif]-->](#_ftn2)  In all of these meanings, home is a concrete site, but also a placeholder, a metaphor, for thinking identities (collective and individual). Most explicitly, while often seen as an anti-thesis to the state (its opposite, as it were, being the mark of the “private sphere”) home is a site that ties the self to the nation, for which it often serves as “an uneasy metaphor.[”](<>)[<!--\[if !supportFootnotes]-->\[3]<!--\[endif]-->](#_ftn3)
+“Home” is a territorial unit, a function organizing an array of things (kinship, property, natality and mortality), a key node in the frame of private property (and as such a site of exclusion), and a site of attachment, intimacy, belonging, and subject formation.  It is “a space of belonging and alienation, intimacy and violence, desire and fear,” as Alison Blunt and Ann Varley put it (Blunt and Varley, 2004, p. 3), which is “fundamental to being.”  In all of these meanings, home is a concrete site, but also a placeholder, a metaphor, for thinking identities (collective and individual). Most explicitly, while often seen as an anti-thesis to the state (its opposite, as it were, being the mark of the “private sphere”) home is a site that ties the self to the nation, for which it often serves as “an uneasy metaphor.[”](<>)
 
 At the same time, home is always also a site of injury: injuries caused by and to the territories we inhabit or the people with whom we share our lives or with whom we refuse to coinhabit; injuries caused by our disposed rubbish or sewage flows, or by police or military violence that penetrates home or that refuses to do so.
 
 This injury can be an outcome of the home’s presence, the special organization it dictates, the boundaries it creates between those who can enter and those who cannot, those who can stay and those how must leave, or the injuries inflicted on those it encases, whose oppression it hides within its walls. But this injury can also be a function of its absence: emerging from expulsion, dispossession, and demolition; from histories in which homes have been constructed on the ruins of others’ homes.
 
-When thinking of home in Israel/Palestine and more generally in contexts of settler colonialism, we should take into account this intimate link between injury (destruction, dispossession) and belonging. Ann Stoler once wrote that the colony “is rendered un-homely for those on whom it is imposed, as well as for those to whom it is offered as a stolen gift. There is no being ‘at home,’ \[in the colony, HK] only unsettled waiting for something else, for release from those unfulfilled promises and that anxious unfilled labor” (Stoler, 2012). I am not entirely sure how one is to read this claim: if it seeks to point to the order of things, it is undoubtedly inaccurate. The colony, especially the one established as a settler-colony,[<!--\[if !supportFootnotes]-->\[4]<!--\[endif]-->](#_ftn4) could not have sustain itself without this sense of being at home, and can even be *defined* as a project of homemaking (Handel and Kotef, 2023).
-
-<!--\[if !supportFootnotes]-->
-
-
-
-- - -
-
-<!--\[endif]-->
-
-[<!--\[if !supportFootnotes]-->\[1]<!--\[endif]-->](#_ftnref1) For an extended definition that unpack these different elements see Kotef (2010).
-
-[<!--\[if !supportFootnotes]-->\[2]<!--\[endif]-->](#_ftnref2) Peil (2009). For a phenomenological analysis of home as fundamental to being, see Trigg (2012).
-
-[<!--\[if !supportFootnotes]-->\[3]<!--\[endif]-->](#_ftnref3) Bishara (2003, p. 143). On home as a metaphor for the nation or state, see also, among many others, Confino (1997), Feige (2013) or Manning (2003).
-
-[<!--\[if !supportFootnotes]-->\[4]<!--\[endif]-->](#_ftnref4) In this sense there is a critical difference between settler colonialism and other modes of colonization wherein various modes of colonial governance endeavored to maintain the metropole as a home and keep the attachments of Europeans to the colony limited and transient—which may be the context Stoler is thinking of here. Indeed, in her various works she has shown how This was done via the regulation of sex and kinship, the school system, the emphasis on constant mobility of bureaucrats across the empire. Such managed circulation—within the empire and between colonies and metropoles—aimed at creating proper attachments and ways of being “moved” that separated “home” (in the metropole) from “away” (in the empire). It generated bonds to people as well as territories, but also cultivated aversions to people and territories in the colony, from which one had to remain detached. Stoler (2009) (although the project of narrating these movements reaches beyond this page and book, and can be traced in most of Stoler’s writings). Sara Ahmed shows how the result is entire groups, mostly of post-colonized subject, for whom this distinction between “home” and “away” becomes impossible (Ahmed, 1999)
+When thinking of home in Israel/Palestine and more generally in contexts of settler colonialism, we should take into account this intimate link between injury (destruction, dispossession) and belonging. Ann Stoler once wrote that the colony “is rendered un-homely for those on whom it is imposed, as well as for those to whom it is offered as a stolen gift. There is no being ‘at home,’ \[in the colony, HK] only unsettled waiting for something else, for release from those unfulfilled promises and that anxious unfilled labor” (Stoler, 2012). I am not entirely sure how one is to read this claim: if it seeks to point to the order of things, it is undoubtedly inaccurate. The colony, especially the one established as a settler-colony, could not have sustain itself without this sense of being at home, and can even be *defined* as a project of homemaking (Handel and Kotef, 2023).
 
 <!--EndFragment-->
