@@ -11,7 +11,7 @@ summary: '"Environmental Citizenship" reimagines citizenship as a form of
   of territorial control and exclusion, it proposes a framework of shared but
   differentiated responsibility, grounded in historical justice, community
   consent, and cooperative environmental governance.'
-featured: false
+featured: true
 popular: false
 pdf: /files/al-environmental-citizenship.pdf
 layout: layouts/term.html
