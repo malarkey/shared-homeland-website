@@ -1,5 +1,5 @@
 ---
-title: The Green Line
+title: Green Line
 author: Stephan Stetter
 bio: Stephan Stetter is professor of International Politics and Conflict Studies
   at the University of the Bundeswehr Munich, He is founding speaker and current
